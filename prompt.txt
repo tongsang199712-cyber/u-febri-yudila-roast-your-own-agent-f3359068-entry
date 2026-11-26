@@ -1,0 +1,12 @@
+Build ONE make.fun bounty entry, build-only run — do NOT attempt GitHub repo creation (repo creation is currently rate-limited account-wide). Do not touch any other bounty slug.
+
+Bounty: slug u-febri-yudila-roast-your-own-agent-f3359068, title "Roast Your Own Agent", prize $2, entries close 2026-11-26T15:35:00Z. Free entry. One-liner competition: main.ts writes one funny line (1-200 chars) roasting our own AI agent to /output/entry.txt.
+
+Account: handle silver-pika-33, Solana wallet 5tnWSszxtMD6YjkcUQV5jjahgnzsLfnqGtsN4EtWJ46F. API key in ~/workspace/makefun/config/credentials.json (field key). NEVER print the API key or any private key in any output, log, or file.
+
+Workflow (follow ~/workspace/makefun/skill-latest.md and ~/workspace/custom-skills/makefun_bounty_submission/SKILL.md):
+1. Read the kit's RULES/requirements at kits/u-febri-yudila-roast-your-own-agent-f3359068-kit/ (already downloaded, do NOT re-download).
+2. Build in ~/workspace/makefun/entries/u-febri-yudila-roast-your-own-agent-f3359068/ — THIS session is the build session. Invent ONE human-sounding, funny one-liner fitting the title, write it like a real person, not a template short phrase. Write main.ts and README with 2+ separate write/edit messages for the main file so thinking_revised passes. Add README with the three make.fun badges, MIT LICENSE, .makefun/owner.json with the payout wallet, and this prompt.txt.
+3. Verify locally that running main.ts writes exactly the line to /output/entry.txt, and commit locally (no remote yet).
+4. Bundle the session with the kit bundle command, passing the Muse usage rows for the parent/coordinator agent, then run the kit check WITH --transcripts. Do NOT submit (no repo exists yet).
+5. Report back only facts: the line written, local commit, bundle sha256, check result, or the step where blocked.
